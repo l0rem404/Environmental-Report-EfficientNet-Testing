@@ -1,0 +1,8 @@
+# Python/Venv
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
